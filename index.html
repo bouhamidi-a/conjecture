@@ -143,7 +143,13 @@ btnGotoSim: " Lancer le Simulateur et tester la Conjecture",
                     <li><strong>Si \\((p,q)\\in \\mathbb{E}\\) :</strong> L'application \\(T_{p,q}\\)  possède exactement deux cycles, le cycle trivial \\(\\Omega(2^{p-q})\\) et le cycle secondaire \\(\\Omega(\\omega_{p,q})\\), sauf pour le cas \\((p,q)=(5,2)\\) où elle possède exactement trois cycles : le cycle trivial \\(\\Omega(2^{5-2})\\)  et deux cycles secondaires \\(\\Omega(76200)\\) et \\(\\Omega(87176)\\).</li>
                 </ol>
                 <p>De plus, pour tous les entiers \\(p\\) et \\(q\\) tels que \\(p\\geq q\\geq 0\\) et pour tout entier \\(n\\geq 1\\), la trajectoire issue de \\(n\\) est bornée et finit par atteindre un élément de l'ensemble \\(A_{p,q}\\).</p>
-<p>Les ensembles   \\(\\mathbb{E}\\), \\(A_{p,q}\\) et les  éléments \\(\\omega_{p,q}\\) sont donnés en dessous. </p>
+                <p><strong>L'ensemble des attracteurs :</strong></p>
+              $$ A_{p,q} = \\begin{cases} 
+            \\{2^{p-q}\\} & \\text{si } (p,q)\\notin \\mathbb{E} \\\\ 
+            \\{2^{p-q},\\omega_{p,q}\\} & \\text{si } (p,q)\\in \\mathbb{E} \\text{ et } (p,q)\\not=(5,2) \\\\ 
+            \\{2^{5-2},76200,87176\\} & \\text{si } (p,q)=(5,2) 
+            \\end{cases} $$
+<p>Les  éléments \\(\\omega_{p,q}\\) sont donnés en dessous. </p>
   </div>          
 
 
